@@ -1,0 +1,19 @@
+<resources>
+    <!-- Основные цвета (Фиолетовые) -->
+    <color name="sport_primary">#6C5CE7</color>
+    <color name="sport_primary_dark">#5A4BCF</color>
+    <color name="sport_accent">#FF7675</color>
+
+    <!-- Фоны -->
+    <color name="bg_light">#F8F9FD</color>
+    <color name="card_light">#FFFFFF</color>
+
+    <!-- Текст -->
+    <color name="text_primary_light">#2D3436</color>
+    <color name="text_secondary_light">#636E72</color>
+
+    <!-- Цвета для кнопок -->
+    <color name="button_text">#FFFFFF</color>
+    <color name="danger_red">#FF3B30</color>
+
+</resources>

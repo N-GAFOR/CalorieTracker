@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/bg_light">
+
+    <!-- Заголовок и Назад -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:text="←"
+            android:textColor="@color/text_primary_light"
+            android:textSize="24sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Продукты"
+            android:textColor="@color/text_primary_light"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnAddCustom"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_btn_green"
+            android:paddingHorizontal="12dp"
+            android:text="+ Свой"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Поиск -->
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/sport_primary"
+        android:hint="Поиск продуктов..."
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/text_primary_light"
+        android:textColorHint="@color/text_secondary_light" />
+
+    <!-- Категории -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:scrollbars="none">
+
+        <RadioGroup
+            android:id="@+id/chipGroupCategories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/chipAll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:paddingEnd="12dp"
+                android:text="Все"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipMeat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingEnd="12dp"
+                android:text="Мясо"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipFish"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingEnd="12dp"
+                android:text="Рыба"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipFruits"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingEnd="12dp"
+                android:text="Фрукты"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipVeggies"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingEnd="12dp"
+                android:text="Овощи"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipMeals"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingEnd="12dp"
+                android:text="Еда"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipDairy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingEnd="12dp"
+                android:text="Молочка"
+                android:textColor="@color/text_primary_light" />
+
+            <RadioButton
+                android:id="@+id/chipSweets"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сладости"
+                android:textColor="@color/text_primary_light" />
+        </RadioGroup>
+    </HorizontalScrollView>
+
+    <!-- Сетка продуктов (GridView) -->
+    <GridView
+        android:id="@+id/gridProducts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"
+        android:numColumns="2"
+        android:verticalSpacing="12dp"
+        android:horizontalSpacing="12dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>

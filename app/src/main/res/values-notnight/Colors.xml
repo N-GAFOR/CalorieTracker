@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Темный фон и текст для ночного режима -->
+    <color name="bg_light">#121212</color>
+    <color name="card_light">#1E1E1E</color>
+    <color name="text_primary_light">#FFFFFF</color>
+    <color name="text_secondary_light">#B0B0B0</color>
+</resources>

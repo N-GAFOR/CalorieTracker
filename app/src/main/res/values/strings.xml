@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CalorieTracker</string>
+    <string name="sport_calories">SPORT CALORIES</string>
+    <string name="login_brand" />
+    <string name="login_title" />
+    <string name="login_subtitle" />
+    <string name="login_hint" />
+    <string name="password_hint" />
+    <string name="login_button" />
+    <string name="register_button" />
+    <string name="guest_button" />
+    <string name="_0">0 ккал</string>
+</resources>

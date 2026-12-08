@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="24dp"
+    android:background="@color/bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <!-- Заголовок с эмодзи -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Создание аккаунта 🏆"
+            android:textColor="@color/text_primary_light"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Заполните данные для начала работы"
+            android:textColor="@color/text_secondary_light"
+            android:textSize="14sp" />
+
+        <!-- Поля ввода -->
+        <EditText
+            android:id="@+id/etRegName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/sport_primary"
+            android:hint="Ваше имя"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light" />
+
+        <EditText
+            android:id="@+id/etRegLogin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/sport_primary"
+            android:hint="Логин"
+            android:inputType="text"
+            android:padding="12dp"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light" />
+
+        <EditText
+            android:id="@+id/etRegPass"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/sport_primary"
+            android:hint="Пароль (не менее 4 символов)"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light" />
+
+        <EditText
+            android:id="@+id/etRegGoal"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/sport_primary"
+            android:hint="Дневная норма ккал (например, 2500)"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light" />
+
+        <!-- Кнопки одинакового размера 56dp -->
+        <Button
+            android:id="@+id/btnRegisterSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_btn_green"
+            android:text="Зарегистрироваться 🏁"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnBackLogin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_btn_dark"
+            android:text="Назад ко входу"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
